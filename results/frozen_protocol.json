@@ -1,0 +1,64 @@
+{
+  "selected": "boosting",
+  "selection_metric": "validation log loss",
+  "capacity_target": 0.1,
+  "score_threshold": 0.5825481630659088,
+  "tuning": {
+    "logistic": {
+      "training_cv_log_loss": 0.4368456096488737,
+      "settings": {
+        "model__alpha": 10.0
+      },
+      "validation_variants_log_loss": {
+        "raw": 0.4397573343841619,
+        "sigmoid": 0.4397388072514512
+      },
+      "variant": "sigmoid"
+    },
+    "boosting": {
+      "training_cv_log_loss": 0.42692400666714825,
+      "settings": {
+        "model__l2_regularization": 1.0,
+        "model__max_iter": 100,
+        "model__max_leaf_nodes": 15,
+        "model__min_samples_leaf": 50
+      },
+      "validation_variants_log_loss": {
+        "raw": 0.4309412734384672,
+        "sigmoid": 0.4309353934317733
+      },
+      "variant": "sigmoid"
+    }
+  },
+  "validation_policy": {
+    "n": 5000,
+    "defaults": 1150,
+    "flagged": 500,
+    "tp": 362,
+    "fp": 138,
+    "fn": 788,
+    "tn": 3712,
+    "flag_rate": 0.1,
+    "precision": 0.724,
+    "recall": 0.31478260869565217,
+    "fpr": 0.035844155844155845
+  },
+  "review_thresholds": [
+    {
+      "validation_capacity": 0.05,
+      "score_threshold": 0.6813432572006707
+    },
+    {
+      "validation_capacity": 0.1,
+      "score_threshold": 0.5825481630659088
+    },
+    {
+      "validation_capacity": 0.2,
+      "score_threshold": 0.32991981675668686
+    },
+    {
+      "validation_capacity": 0.3,
+      "score_threshold": 0.23051216095179536
+    }
+  ]
+}
